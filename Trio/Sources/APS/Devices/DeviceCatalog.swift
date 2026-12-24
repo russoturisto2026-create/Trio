@@ -445,7 +445,7 @@ extension DeviceCatalog {
             name: "Apex TruCare III",
             supportedModels: ["TruCare III"],
             basalCapability: BasalRateCapability(supportedRates: ApexPumpManager.onboardingSupportedBasalRates),
-            reportsRewindEvents: false
+            reportsRewindEvents: true
         ),
         PumpCatalogEntry(
             MockPumpManager.self,
